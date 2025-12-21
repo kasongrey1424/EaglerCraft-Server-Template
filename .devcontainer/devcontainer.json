@@ -1,6 +1,0 @@
-
-{
-  "name": "EaglerCraft Preset Codespace",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "postCreateCommand": "bash setup.sh"
-}
