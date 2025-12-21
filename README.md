@@ -23,9 +23,9 @@ Next, click "codespaces"
 
 <img width="249" height="46" alt="image" src="https://github.com/user-attachments/assets/3fcb1435-9a6c-4778-92ab-a1792220216d" />
 
-Now, click "CLICK HERE!"
+Now, click "Create Codespace on Main"
 
-<img width="371" height="85" alt="image" src="https://github.com/user-attachments/assets/e2998225-6320-4f40-9485-2212f1c64b1a" />
+<img width="234" height="46" alt="image" src="https://github.com/user-attachments/assets/3e9e0dd8-75f0-4558-a9ee-0ed126177200" />
 
 Then, download and unzip from versions tab (click the versions button on the left, NOT WINDOWS (V1) ) "Github Container Eagler Server", and upload the unzipped folder to codespace.
 
