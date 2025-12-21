@@ -8,4 +8,14 @@ This means you are free to use, modify, and share my contributions under the ter
 
 ⚠️ Note: Since the original repo was unlicensed, parts of this project remain under "all rights reserved" unless the original author grants a license.
 
-Now, if you dont want to download the files and set everything up, you can use codespace. Use the program included to download all the files.
+Now, if you dont want to download the files and set everything up, you can use codespace.
+
+First, click "code"
+
+<img width="127" height="63" alt="image" src="https://github.com/user-attachments/assets/6ac06b96-2fe3-45a3-be51-f34e4d12426f" />
+
+Next, click "codespaces"
+
+<img width="249" height="46" alt="image" src="https://github.com/user-attachments/assets/3fcb1435-9a6c-4778-92ab-a1792220216d" />
+
+Now, this can act as a computer. Have fun!
