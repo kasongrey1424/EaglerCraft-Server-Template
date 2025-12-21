@@ -57,4 +57,4 @@ In eaglercraft, go to multiplayer, then direct connect, and paste that url you c
 
 <img width="1875" height="956" alt="image" src="https://github.com/user-attachments/assets/955ca805-0360-40e1-9089-1c49491904ea" />
 
-There you have it, your very one eagler craft server! From the "server" folder inside the console running there, you can run "op (your EAGLERCRAFT username)" . Have a great time playing!
+There you have it, your very own eagler craft server! From the "server" folder inside the console running there, you can run "op (your EAGLERCRAFT username)" . Have a great time playing!
