@@ -8,4 +8,4 @@ This means you are free to use, modify, and share my contributions under the ter
 
 ⚠️ Note: Since the original repo was unlicensed, parts of this project remain under "all rights reserved" unless the original author grants a license.
 
-Now, if you dont want to download the files and set everything up, you can use codespace. All the files are unziped for you.
+Now, if you dont want to download the files and set everything up, you can use codespace. Use the program included to download all the files.
