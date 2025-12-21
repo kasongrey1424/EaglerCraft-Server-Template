@@ -18,4 +18,8 @@ Next, click "codespaces"
 
 <img width="249" height="46" alt="image" src="https://github.com/user-attachments/assets/3fcb1435-9a6c-4778-92ab-a1792220216d" />
 
+Now, click "CLICK HERE!"
+
+<img width="371" height="85" alt="image" src="https://github.com/user-attachments/assets/e2998225-6320-4f40-9485-2212f1c64b1a" />
+
 Now, this can act as a computer. Have fun!
