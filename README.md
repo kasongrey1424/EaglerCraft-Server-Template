@@ -22,4 +22,34 @@ Now, click "CLICK HERE!"
 
 <img width="371" height="85" alt="image" src="https://github.com/user-attachments/assets/e2998225-6320-4f40-9485-2212f1c64b1a" />
 
-Now, this can act as a computer. Have fun!
+Then, download and unzip from versions "V2 (Linux)," and upload the unzipped folder to codespace.
+
+<img width="308" height="214" alt="image" src="https://github.com/user-attachments/assets/7967ea15-ef5b-4d29-b521-e291901c7da4" />
+
+Right click on a folder and select "open in intagrated terminal" to have that directory in the terminal.
+
+Now in that directory you can run chmod +x (the file you want to run) and run the sh files in the folders using ./(the file you want to run)
+
+From your local unzipped folder, open Eaglercraft_1.12_Offline_en_US.html
+
+<img width="703" height="31" alt="image" src="https://github.com/user-attachments/assets/7bbc4596-e0de-4062-84fe-fcd92109ab3b" />
+
+Go to both folders "Server" and "Bungee", and run ./chmod +x start.sh on both terminals in both folders, and then in both folders run ./start.sh. (Give it minute to start.)
+
+Now you need to connect. Go to the ports tab.
+
+<img width="572" height="45" alt="image" src="https://github.com/user-attachments/assets/8f5f2641-107d-4948-9dd9-6e56a7d1b8d5" />
+
+Right click on it, go to "visibility", and set to public.
+
+<img width="1174" height="308" alt="image" src="https://github.com/user-attachments/assets/f88ccc3e-98fc-489e-a78f-9d9cef8555ba" />
+
+Now coppy the link.
+
+<img width="353" height="25" alt="image" src="https://github.com/user-attachments/assets/26befa1b-8a2a-435c-933e-da5bb284544f" />
+
+In eaglercraft, go to multiplayer, then direct connect, and paste that url you coppied. At the beginning, replace https:// with wss:// . And at the end add :8081 . Now connect!
+
+<img width="1875" height="956" alt="image" src="https://github.com/user-attachments/assets/955ca805-0360-40e1-9089-1c49491904ea" />
+
+There you have it, your very one eagler craft server! From the "server" folder inside the console running there, you can run "op (your EAGLERCRAFT username)" . Have a great time playing!
