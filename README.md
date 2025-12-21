@@ -45,7 +45,7 @@ Now you need to connect. Go to the ports tab.
 
 <img width="572" height="45" alt="image" src="https://github.com/user-attachments/assets/8f5f2641-107d-4948-9dd9-6e56a7d1b8d5" />
 
-Right click on it, go to "visibility", and set to public.
+Right click on the port farward that has 8081, go to "visibility", and set to public.
 
 <img width="1174" height="308" alt="image" src="https://github.com/user-attachments/assets/f88ccc3e-98fc-489e-a78f-9d9cef8555ba" />
 
