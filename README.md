@@ -1,6 +1,8 @@
 
 FOR LOCALLY DOWNLOADING SEREVR, DO *NOT* DOWNLOAD *Github Container Eagler Server (CODESPACE)*. IT DOES *NOT* WORK ON WINDOWS. ONLY DOWNLOAD IT FOR MAKING THE CODESPACE VERSION AND GETTING THE LOCAL COPPY OF EAGLERCRAFT.
 
+Instructions for making the codespace version are in this readme.
+
 ## Credits
 This project is based on [QuizzityMC/EaglerServer-1.12](https://github.com/QuizzityMC/EaglerServer-1.12).  
 The original repository did not include a license file.  
