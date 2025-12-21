@@ -7,3 +7,5 @@ My modifications to this project are released under the GNU GPL v3.0.
 This means you are free to use, modify, and share my contributions under the terms of the GPL v3.  
 
 ⚠️ Note: Since the original repo was unlicensed, parts of this project remain under "all rights reserved" unless the original author grants a license.
+
+Now, if you dont want to download the files and set everything up, you can use codespace. All the files are unziped for you.
