@@ -22,7 +22,7 @@ Now, click "CLICK HERE!"
 
 <img width="371" height="85" alt="image" src="https://github.com/user-attachments/assets/e2998225-6320-4f40-9485-2212f1c64b1a" />
 
-Then, download and unzip from versions "Github Container Eagler Server", and upload the unzipped folder to codespace.
+Then, download and unzip from versions tab (click the versions button on the left) "Github Container Eagler Server", and upload the unzipped folder to codespace.
 
 <img width="308" height="214" alt="image" src="https://github.com/user-attachments/assets/7967ea15-ef5b-4d29-b521-e291901c7da4" />
 
