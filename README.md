@@ -39,7 +39,7 @@ From your local unzipped folder, open Eaglercraft_1.12_Offline_en_US.html
 
 <img width="703" height="31" alt="image" src="https://github.com/user-attachments/assets/7bbc4596-e0de-4062-84fe-fcd92109ab3b" />
 
-Go to both folders "Server" and "Bungee", and run ./chmod +x start.sh on both terminals in both folders, and then in both folders run ./start.sh. (Give it minute to start.)
+Go to both folders "Server" and "Bungee", and run *chmod +x start.sh* on both terminals in both folders, and then in both folders run *./start.sh*. (Give it minute to start.)
 
 Now you need to connect. Go to the ports tab.
 
